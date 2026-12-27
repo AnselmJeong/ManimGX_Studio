@@ -23,9 +23,9 @@
     "test:types": "tsc --project tests/tsconfig.json"
   },
   "devDependencies": {
-    "@types/bun": "1.4.2",
-    "prettier": "3.9.9",
-    "typescript": "7.0.2"
+    "@types/bun": "1.5.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2"
   },
   "license": "MIT",
   "author": "Academa Team <team@academa.ai>",
